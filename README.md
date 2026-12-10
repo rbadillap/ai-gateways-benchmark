@@ -27,6 +27,7 @@ request time, so no secret has to sit in the config file.
 | `ANTHROPIC_API_KEY` | `anthropic`, `cloudflare-anthropic` |
 | `AI_GATEWAY_API_KEY` | `vercel` |
 | `OPENROUTER_API_KEY` | `openrouter` |
+| `THEROUTER_API_KEY` | `therouter` |
 | `CLOUDFLARE_API_KEY`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_GATEWAY_ID` | `cloudflare`, `cloudflare-anthropic` |
 
 Drop any gateway from `config.json` whose keys you don't have.
@@ -90,7 +91,8 @@ The example config ships a provider-direct baseline row and both Cloudflare
 shapes: `cloudflare` uses the OpenAI-compatible `compat` endpoint, which
 requires provider keys stored in the gateway (BYOK), while
 `cloudflare-anthropic` passes the provider key per request instead, so it
-works without stored keys.
+works without stored keys. The `therouter` example uses the standard
+OpenAI-compatible endpoint with dynamic upstream routing.
 
 ## Read this before publishing numbers
 
